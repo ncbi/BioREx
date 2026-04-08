@@ -344,7 +344,7 @@ def dump_pred_2_pubtator_file(in_pubtator_file,
                                   '\t' + rel.rel_type + 
                                   '\t' + rel.id1 + 
                                   '\t' + rel.id2 + 
-                                  '\t' + rel.score + '\n')
+                                  '\t' + str(rel.score) + '\n')
                 
     pred_writer.close()
     
